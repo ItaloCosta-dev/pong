@@ -36,6 +36,7 @@
   "name":"pong",
   "resources":[
     {"id":{"name":"rm_partida","path":"rooms/rm_partida/rm_partida.yy",},},
+    {"id":{"name":"spr_quadra","path":"sprites/spr_quadra/spr_quadra.yy",},},
   ],
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
