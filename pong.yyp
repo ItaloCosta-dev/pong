@@ -35,10 +35,12 @@
   },
   "name":"pong",
   "resources":[
+    {"id":{"name":"obj_bola","path":"objects/obj_bola/obj_bola.yy",},},
     {"id":{"name":"obj_raquete1","path":"objects/obj_raquete1/obj_raquete1.yy",},},
     {"id":{"name":"obj_raquete2","path":"objects/obj_raquete2/obj_raquete2.yy",},},
     {"id":{"name":"rm_partida","path":"rooms/rm_partida/rm_partida.yy",},},
     {"id":{"name":"raquete_1","path":"sprites/raquete_1/raquete_1.yy",},},
+    {"id":{"name":"spr_bola","path":"sprites/spr_bola/spr_bola.yy",},},
     {"id":{"name":"spr_quadra","path":"sprites/spr_quadra/spr_quadra.yy",},},
   ],
   "resourceType":"GMProject",
