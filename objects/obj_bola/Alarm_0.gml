@@ -1,0 +1,1 @@
+speed = velocidade_bola;
