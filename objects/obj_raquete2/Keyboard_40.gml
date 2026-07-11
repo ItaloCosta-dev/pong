@@ -1,2 +1,5 @@
 //----- Movimentação da raquete para baixo -----//
-y += velocidade_raquete;
+if (global.dois_jogadores == true)
+{
+	y += velocidade_raquete;
+}
