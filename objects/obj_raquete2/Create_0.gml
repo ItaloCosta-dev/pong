@@ -1,0 +1,1 @@
+velocidade_raquete = 1.5;
