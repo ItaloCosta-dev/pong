@@ -3,3 +3,8 @@ global.dois_jogadores = false;
 
 // Velocidade vertical da bola
 global.velocidade_vertical_da_bola = 0;
+
+// Gols
+global.gols_p1 = 0;
+global.gols_p2 = 0;
+
